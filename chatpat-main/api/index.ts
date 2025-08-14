@@ -4,10 +4,7 @@ import { registerRoutes } from "../server/routes";
 
 const app = express();
 app.use(express.json());
-app.use(express.urlencoded({ extended: false }));
 
-(async () => {
-  await registerRoutes(app);
-})();
+await registerRoutes(app);
 
-export default app;
+export default app; // no app.listen()
